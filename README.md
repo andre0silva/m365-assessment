@@ -8,8 +8,6 @@ Três perguntas que todo tenant Microsoft 365 deveria responder hoje, com um scr
 
 O script **não altera nada** no tenant. Ele só lê e grava os resultados em CSV.
 
-![demo](docs/demo.gif)
-
 ## Como usar
 
 ```powershell
